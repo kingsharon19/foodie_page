@@ -16,6 +16,7 @@ async function loadFully(page) {
             window.scrollTo(0, y);
             await new Promise(r => setTimeout(r, 120));
         }
+
         window.scrollTo(0, 0);
     });
     await page.mouse.move(1, 300);
@@ -69,18 +70,35 @@ test('the two silent failures stay fixed', async ({ page }) => {
     await page.goto('/', { waitUntil: 'load' });
     const out = await page.evaluate(() => ({
         footerButtonFontSize: getComputedStyle(document.querySelector('.footer-form .btn')).fontSize,
-        preloadsApply: [...document.querySelectorAll('link[rel="preload"]')].map(l => {
-            const m = l.getAttribute('media');
-            return m ? window.matchMedia(m).matches : true;
-        }),
+        preloadsApply:
+            [...document.querySelectorAll('link[rel="preload"]')].map(l => ({
+                href: l.href,
+                media: l.getAttribute('media'),
+                applies: l.media ? window.matchMedia(l.media).matches : true
+            })),
     }));
+    console.log('preload details:', out.preloadsApply);
     expect(out.footerButtonFontSize).toBe('14px');
     expect(out.preloadsApply.every(Boolean)).toBe(true);
 });
 
 test('layout shift and page weight stay within the baseline', async ({ page }) => {
     let bytes = 0;
-    page.on('response', async r => { try { bytes += (await r.body()).length; } catch {} });
+    const resources = [];
+    const pendingBodies = [];
+
+    page.on('response', r => {
+        pendingBodies.push((async () => {
+            try {
+                const size = (await r.body()).length;
+                bytes += size;
+                resources.push({
+                    url: r.url(),
+                    kb: Math.round(size / 1024)
+                });
+            } catch {}
+        })());
+    });
     await page.addInitScript(() => {
         window.__cls = 0;
         new PerformanceObserver(list => {
@@ -88,6 +106,12 @@ test('layout shift and page weight stay within the baseline', async ({ page }) =
         }).observe({ type: 'layout-shift', buffered: true });
     });
     await loadFully(page);
+    await Promise.all(pendingBodies);
+
+    console.log(
+        'Largest files:',
+        resources.sort((a, b) => b.kb - a.kb).slice(0, 10)
+    );
     const cls = await page.evaluate(() => window.__cls);
     const kb = Math.round(bytes / 1024);
     console.log(`CLS=${cls.toFixed(4)} pageWeightKB=${kb}`);

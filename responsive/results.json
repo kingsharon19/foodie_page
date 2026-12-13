@@ -1,0 +1,29 @@
+[
+  {
+    "width": 360,
+    "viewport": 360,
+    "contentWidth": 352,
+    "bodyOverflowHidden": true,
+    "userCanScrollSideways": false,
+    "clippedTextElements": 0,
+    "clippedExamples": []
+  },
+  {
+    "width": 768,
+    "viewport": 768,
+    "contentWidth": 760,
+    "bodyOverflowHidden": true,
+    "userCanScrollSideways": false,
+    "clippedTextElements": 0,
+    "clippedExamples": []
+  },
+  {
+    "width": 1200,
+    "viewport": 1200,
+    "contentWidth": 1192,
+    "bodyOverflowHidden": true,
+    "userCanScrollSideways": false,
+    "clippedTextElements": 0,
+    "clippedExamples": []
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "C_keep_png": {
+    "pageWeightKB": 2161,
+    "waveImagesKB": 5.8,
+    "waveImageRequests": 2,
+    "meanMismatch": 10.1,
+    "maxMismatch": 18.5,
+    "seams": [
+      {
+        "section": "section-divider white promo",
+        "mismatch": 17.5
+      },
+      {
+        "section": "section-divider gray about",
+        "mismatch": 0
+      },
+      {
+        "section": "section-divider white cta",
+        "mismatch": 17.5
+      },
+      {
+        "section": "section-divider gray delivery",
+        "mismatch": 0
+      },
+      {
+        "section": "section-divider white testi",
+        "mismatch": 17.5
+      },
+      {
+        "section": "section-divider gray banner",
+        "mismatch": 0
+      },
+      {
+        "section": "section-divider white blog",
+        "mismatch": 18.5
+      }
+    ]
+  },
+  "A_hide": {
+    "pageWeightKB": 2155,
+    "waveImagesKB": 0,
+    "waveImageRequests": 0,
+    "meanMismatch": 93.3,
+    "maxMismatch": 366.9,
+    "seams": [
+      {
+        "section": "section-divider white promo",
+        "mismatch": 50.2
+      },
+      {
+        "section": "section-divider gray about",
+        "mismatch": 50.2
+      },
+      {
+        "section": "section-divider white cta",
+        "mismatch": 366.9
+      },
+      {
+        "section": "section-divider gray delivery",
+        "mismatch": 50.2
+      },
+      {
+        "section": "section-divider white testi",
+        "mismatch": 50.2
+      },
+      {
+        "section": "section-divider gray banner",
+        "mismatch": 50.2
+      },
+      {
+        "section": "section-divider white blog",
+        "mismatch": 35.2
+      }
+    ]
+  },
+  "B_recolor_mask": {
+    "pageWeightKB": 2162,
+    "waveImagesKB": 5.8,
+    "waveImageRequests": 2,
+    "meanMismatch": 10.1,
+    "maxMismatch": 18.5,
+    "seams": [
+      {
+        "section": "section-divider white promo",
+        "mismatch": 17.5
+      },
+      {
+        "section": "section-divider gray about",
+        "mismatch": 0
+      },
+      {
+        "section": "section-divider white cta",
+        "mismatch": 17.5
+      },
+      {
+        "section": "section-divider gray delivery",
+        "mismatch": 0
+      },
+      {
+        "section": "section-divider white testi",
+        "mismatch": 17.5
+      },
+      {
+        "section": "section-divider gray banner",
+        "mismatch": 0
+      },
+      {
+        "section": "section-divider white blog",
+        "mismatch": 18.5
+      }
+    ]
+  }
+}

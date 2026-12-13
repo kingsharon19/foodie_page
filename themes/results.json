@@ -1,0 +1,26 @@
+{
+  "original": {
+    "failingOnSolid": 0,
+    "lowestRatio": 7.31,
+    "overImages": 0,
+    "failures": []
+  },
+  "A_cream_orange": {
+    "failingOnSolid": 0,
+    "lowestRatio": 6.02,
+    "overImages": 0,
+    "failures": []
+  },
+  "B_green": {
+    "failingOnSolid": 0,
+    "lowestRatio": 6.35,
+    "overImages": 0,
+    "failures": []
+  },
+  "C_terracotta": {
+    "failingOnSolid": 0,
+    "lowestRatio": 7.31,
+    "overImages": 0,
+    "failures": []
+  }
+}

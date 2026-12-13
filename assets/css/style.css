@@ -255,9 +255,9 @@ body.active { overflow: hidden; }
   background-position: bottom;
 }
 
-.section-divider.white::after { background-image: url("../images/shape-white.png"); }
+.section-divider.white::after { background-image: url("../images/shape-white.webp"); }
 
-.section-divider.gray::after { background-image: url("../images/shape-grey.png"); }
+.section-divider.gray::after { background-image: url("../images/shape-grey.webp"); }
 
 .w-100 { width: 100%; }
 
@@ -515,7 +515,7 @@ body.active { overflow: hidden; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  cursor: url("../images/close.png"), auto;
+  cursor: url("../images/close.webp"), auto;
 }
 
 
@@ -829,7 +829,7 @@ body.active { overflow: hidden; }
 .cta::before {
   bottom: auto;
   top: 0;
-  background-image: url("../images/shape-grey.png");
+  background-image: url("../images/shape-grey.webp");
   transform: scaleY(-1);
 }
 
@@ -1417,7 +1417,7 @@ textarea.input-field {
     bottom: -2px;
     width: 100%;
     height: 100%;
-    background-image: url("../images/hero-bg-shape.png");
+    background-image: url("../images/hero-bg-shape.webp");
     background-repeat: no-repeat;
     background-size: contain;
     background-position: right bottom;
@@ -1775,8 +1775,8 @@ css
 .section-divider.white::after {
   background-color: var(--page-bg);
   background-image: none;
-  -webkit-mask-image: url("../images/shape-white.png");
-  mask-image: url("../images/shape-white.png");
+  -webkit-mask-image: url("../images/shape-white.webp");
+  mask-image: url("../images/shape-white.webp");
   -webkit-mask-repeat: repeat no-repeat;
   mask-repeat: repeat no-repeat;
   -webkit-mask-position: bottom;
@@ -1786,8 +1786,8 @@ css
 .section-divider.gray::after {
   background-color: var(--isabelline);
   background-image: none;
-  -webkit-mask-image: url("../images/shape-grey.png");
-  mask-image: url("../images/shape-grey.png");
+  -webkit-mask-image: url("../images/shape-grey.webp");
+  mask-image: url("../images/shape-grey.webp");
   -webkit-mask-repeat: repeat no-repeat;
   mask-repeat: repeat no-repeat;
   -webkit-mask-position: bottom;
@@ -1797,8 +1797,8 @@ css
 .cta::before {
   background-color: var(--isabelline);
   background-image: none;
-  -webkit-mask-image: url("../images/shape-grey.png");
-  mask-image: url("../images/shape-grey.png");
+  -webkit-mask-image: url("../images/shape-grey.webp");
+  mask-image: url("../images/shape-grey.webp");
   -webkit-mask-repeat: repeat no-repeat;
   mask-repeat: repeat no-repeat;
   -webkit-mask-position: bottom;
@@ -1807,8 +1807,8 @@ css
 .section-divider.white::after {
   background-color: var(--page-bg);
   background-image: none;
-  -webkit-mask-image: url("../images/shape-white.png");
-  mask-image: url("../images/shape-white.png");
+  -webkit-mask-image: url("../images/shape-white.webp");
+  mask-image: url("../images/shape-white.webp");
   -webkit-mask-repeat: repeat no-repeat;
   mask-repeat: repeat no-repeat;
   -webkit-mask-position: bottom;
@@ -1818,8 +1818,8 @@ css
 .section-divider.gray::after {
   background-color: var(--isabelline);
   background-image: none;
-  -webkit-mask-image: url("../images/shape-grey.png");
-  mask-image: url("../images/shape-grey.png");
+  -webkit-mask-image: url("../images/shape-grey.webp");
+  mask-image: url("../images/shape-grey.webp");
   -webkit-mask-repeat: repeat no-repeat;
   mask-repeat: repeat no-repeat;
   -webkit-mask-position: bottom;
@@ -1829,8 +1829,8 @@ css
 .cta::before {
   background-color: var(--isabelline);
   background-image: none;
-  -webkit-mask-image: url("../images/shape-grey.png");
-  mask-image: url("../images/shape-grey.png");
+  -webkit-mask-image: url("../images/shape-grey.webp");
+  mask-image: url("../images/shape-grey.webp");
   -webkit-mask-repeat: repeat no-repeat;
   mask-repeat: repeat no-repeat;
   -webkit-mask-position: bottom;
